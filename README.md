@@ -68,3 +68,10 @@
 - 这是一个个人学习项目，不是北京理工大学官方产品。
 - 课件与题目来自课程资料，仅供个人学习使用。
 - 在线版不包含任何 API Key；AI 问答的 Key 由访客保存在自己的浏览器 localStorage 里。
+
+## Android APK
+
+- 下载：[有理数 Android v1.0.0](https://github.com/qwpzz2024/youlishu/releases/download/android-v1.0.0/youlishu-v1.0.0.apk)（12.4 MB）
+- 源码：`android/`；由 GitHub Actions（`.github/workflows/android-apk.yml`）自动构建，每次推送自动生成。
+- 安装包内置离线 `index.html`；需要联网的链接（如完整课件 PDF）会交给系统浏览器打开。
+
