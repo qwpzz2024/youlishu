@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1f3864">
+<title>有理数 · 手机测试版下载站</title>
+<link rel="icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}
+:root{--navy:#1f3864;--blue:#2e5c9a;--sky:#eaf5fd;--tint:#eef3fb;--ink:#18202f;--sub:#64748b;--line:#d9e1f0;--pink:#f2a4bd;--peach:#ffd7b5}
+html,body{margin:0;padding:0;min-height:100%}
+body{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;color:var(--ink);
+ background:
+  radial-gradient(circle at 8% 7%,rgba(255,215,181,.55),transparent 22%),
+  radial-gradient(circle at 88% 17%,rgba(196,233,255,.7),transparent 26%),
+  linear-gradient(160deg,#f8fbff,#eef7ff 60%,#fff7f2);}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 34px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--sub);margin-bottom:16px}
+.nav a{color:var(--blue);text-decoration:none;font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:6px;border:1px solid #c6def0;background:rgba(255,255,255,.75);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--navy);font-weight:700}
+.hero{position:relative;overflow:hidden;border-radius:26px;background:linear-gradient(135deg,var(--navy),#3564a1 60%,#5a8cc0);color:#fff;padding:22px 20px 18px;box-shadow:0 22px 50px -26px rgba(19,51,92,.7);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:22px 22px;z-index:-1}
+.hero::after{content:"🍑";position:absolute;right:82px;top:-12px;font-size:104px;opacity:.12;transform:rotate(-12deg);z-index:-1}
+.kicker{font-size:12px;letter-spacing:.08em;opacity:.82}
+.hero h1{font-size:30px;line-height:1.25;margin:6px 110px 6px 0;font-weight:900;letter-spacing:.01em}
+.lead{font-size:13.5px;line-height:1.8;opacity:.93;margin:0 94px 0 0}
+.chibi{position:absolute;right:10px;bottom:-5px;width:94px;height:94px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.22))}
+.card{background:rgba(255,255,255,.93);border:1px solid rgba(203,222,242,.9);border-radius:18px;padding:16px 17px;margin-top:12px;box-shadow:0 10px 30px -26px rgba(25,61,105,.5)}
+.card h2{font-size:16px;margin:0 0 8px;color:var(--navy)}
+.build{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ver{font-size:20px;font-weight:900;color:var(--navy)}
+.tag{font-size:11.5px;background:#eef3fb;border:1px solid #d9e1f0;border-radius:999px;padding:3px 9px;color:var(--blue);font-weight:600}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0 12px}
+.meta div{background:#f4f9fe;border:1px solid #e0ecf6;border-radius:11px;padding:7px 9px;font-size:12px;line-height:1.6}
+.meta span{display:block;color:var(--sub);font-size:11px}
+.meta b{display:block;color:var(--navy);word-break:break-word}
+.dl{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:54px;border-radius:15px;background:linear-gradient(135deg,#1f3864,#3566a6);color:#fff;font-size:17px;font-weight:800;text-decoration:none;box-shadow:0 12px 22px -16px rgba(20,54,100,.75)}
+.dl:active{transform:translateY(1px)}
+.sub{font-size:11.5px;color:var(--sub);text-align:center;line-height:1.7;margin-top:7px}
+.hash{font-family:Consolas,ui-monospace,monospace;font-size:10.5px;word-break:break-all;color:var(--sub);line-height:1.6}
+.qrbox{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;flex:0 0 auto;border:8px solid #fff;border-radius:14px;box-shadow:0 5px 16px -10px rgba(20,50,80,.5)}
+.qrtext{flex:1;min-width:190px}
+.qrtext b{color:var(--navy)}
+.qrtext p{margin:4px 0 0;font-size:12.5px;line-height:1.8;color:var(--sub)}
+.steps{margin:0;padding:0;list-style:none;font-size:13px;line-height:1.9}
+.steps li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.steps li:last-child{border-bottom:0}
+.fine{font-size:11.5px;line-height:1.8;color:var(--sub)}
+.testlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.testlist span{font-size:11.5px;border:1px solid #d9e1f0;background:#f6faff;border-radius:999px;padding:4px 9px;color:var(--navy)}
+.foot{text-align:center;color:var(--sub);font-size:11.5px;line-height:1.8;margin-top:18px}
+.foot .momo{font-size:20px}
+@media(min-width:600px){.wrap{padding-top:40px}.hero{padding:28px 28px 22px}.hero h1{font-size:38px;margin-right:150px}.lead{margin-right:140px;font-size:14.5px}.chibi{width:128px;height:128px;right:18px;bottom:-4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <span class="badge">🧪 手机测试站 · 仅测试</span>
+    <a href="../">← 回到有理数正式版</a>
+  </div>
+
+  <section class="hero">
+    <div class="kicker">有理数 · 手机测试版下载站</div>
+    <h1>桃理邀你来试试<br>手机测试版～</h1>
+    <p class="lead">这是测试专用安装包，只给正在帮忙检查的你。正式版还没有推送，等你的手机测试通过后再上架。</p>
+    <img class="chibi" src="chibi.webp" alt="Q版桃理">
+  </section>
+
+  <section class="card">
+    <div class="build">
+      <div><div class="ver">有理数 · 手机测试版 v1.0.1</div><div class="sub" style="text-align:left;margin-top:3px">内置页面 20261221-1600 · 2026-12-21</div></div>
+      <span class="tag">可新旧共存</span>
+    </div>
+    <div class="meta">
+      <div><span>安装包大小</span><b>12.4 MB</b></div>
+      <div><span>Android 版本</span><b>1.0.1（versionCode 2）</b></div>
+      <div><span>测试版包名</span><b>com.qwpzz2024.youlishu.test</b></div>
+      <div><span>桌面名称</span><b>有理数 · 测试版</b></div>
+    </div>
+    <a class="dl" href="youlishu-android-v1.0.1-test.apk" download="有理数-Android-v1.0.1-手机测试版.apk">📥 下载手机测试版 APK</a>
+    <div class="sub">独立测试包 · 不会覆盖你的正式版，也不会影响你电脑上的记录</div>
+    <div class="hash" style="margin-top:8px">SHA-256：ef4f3452368277832249de6ed9dbcb1e241f109e385a922a4eb5170968f030a7</div>
+  </section>
+
+  <section class="card">
+    <h2>📱 用手机打开这个页面</h2>
+    <div class="qrbox">
+      <img src="qr.png" alt="手机扫码打开手机测试站">
+      <div class="qrtext">
+        <b>用手机浏览器扫左边的二维码</b>
+        <p>也可以直接在手机浏览器输入：<br><span class="hash">https://qwpzz2024.github.io/youlishu/beta/</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🧪 这一版想请你帮忙检查</h2>
+    <div class="testlist">
+      <span>🙈 隐藏部分栏目</span><span>↔️ 剩余栏目自动放大</span><span>📏 栏目按钮大小滑块</span>
+      <span>📣 桃理 Q 版更新公告</span><span>🧰 批量工作</span><span>🔄 软件更新</span>
+    </div>
+    <div class="fine" style="margin-top:10px">如果发现问题，直接告诉我就好；通过之后，我会再把它做成正式版更新推送给大家。</div>
+  </section>
+
+  <section class="card">
+    <h2>🛠️ 安装步骤</h2>
+    <ol class="steps">
+      <li>① 点上面的「📥 下载手机测试版 APK」，下载完成后打开它。</li>
+      <li>② 如果手机提示「禁止安装未知应用」，按页面提示允许浏览器安装即可。</li>
+      <li>③ 桌面上会多出一个「有理数 · 测试版」图标，它和旧版是两个不同的应用。</li>
+      <li>④ 测试完可以直接卸载测试版，不会动到你正式版的学习数据。</li>
+    </ol>
+  </section>
+
+  <div class="foot">
+    <div class="momo">🍑</div>
+    <div>有理数 · 桃理陪你学</div>
+    <div>手机测试站 · 只在测试期间开放 · <a href="../" style="color:var(--blue)">正式版网站</a></div>
+  </div>
+</div>
+</body>
+</html>
