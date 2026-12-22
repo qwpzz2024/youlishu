@@ -1,4 +1,4 @@
-const VERSION = '20261221-1720';
+const VERSION = '20261222-1335';
 const CACHE = 'study-' + VERSION;
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
