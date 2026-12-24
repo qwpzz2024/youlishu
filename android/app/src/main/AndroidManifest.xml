@@ -3,6 +3,21 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!--
+        不申请 READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE / CAMERA：
+        网页里的图片、文件选择统一走系统文件选择器（ACTION_GET_CONTENT / SAF），
+        系统只对用户选中的 URI 授予临时读取权限，Android 7 到最新版本都不需要额外权限。
+    -->
+
+    <!-- 手机、平板、折叠屏与大屏设备都支持；不在 Activity 上锁定方向或尺寸。 -->
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:resizeable="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -13,9 +28,9 @@
 
         <activity
             android:name=".MainActivity"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|keyboardHidden|keyboard|navigation|uiMode"
             android:exported="true"
-            android:screenOrientation="portrait"
+            android:resizeableActivity="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
